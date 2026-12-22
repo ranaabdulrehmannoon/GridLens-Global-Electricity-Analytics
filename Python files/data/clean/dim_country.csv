@@ -1,0 +1,231 @@
+iso_code,country,region,subregion,gdp_per_capita_2019,income_group,plant_count,total_capacity_gw
+ABW,Aruba,North America,Caribbean,31902.80981831946,High income,0,
+AFG,Afghanistan,Asia,Southern Asia,497.7414292575022,Low income,9,0.30055
+AGO,Angola,Africa,Middle Africa,2191.3477637355495,Lower-middle income,14,1.0711799999999998
+ALB,Albania,Europe,Southern Europe,5396.214243284315,Upper-middle income,8,1.529
+AND,Andorra,Europe,Southern Europe,41328.61239291029,High income,0,
+ANT,Netherlands Antilles,North America,Caribbean,,No data,0,
+ARE,United Arab Emirates,Asia,Western Asia,45376.17083815583,High income,30,30.327
+ARG,Argentina,South America,South America,9963.674161716628,Upper-middle income,236,32.913078999999996
+ARM,Armenia,Asia,Western Asia,4828.504886265981,Upper-middle income,8,3.271
+ASM,American Samoa,Oceania,Polynesia,13672.576657298028,High income,0,
+ATA,Antarctica,Antarctica,Antarctica,,No data,0,
+ATG,Antigua and Barbuda,North America,Caribbean,18730.00479663743,High income,0,
+AUS,Australia,Oceania,Australia and New Zealand,55049.57191971913,High income,486,65.852016
+AUT,Austria,Europe,Western Europe,50067.585726589205,High income,103,11.2271
+AZE,Azerbaijan,Asia,Western Asia,4805.753717659169,Upper-middle income,14,5.764
+BDI,Burundi,Africa,Eastern Africa,216.9729709006161,Low income,4,0.05717
+BEL,Belgium,Europe,Western Europe,46641.72140170868,High income,69,13.4048
+BEN,Benin,Africa,Western Africa,1170.8859954113946,Lower-middle income,2,0.0605
+BFA,Burkina Faso,Africa,Western Africa,765.2295604016421,Low income,7,0.229306
+BGD,Bangladesh,Asia,Southern Asia,2122.0783966749254,Lower-middle income,57,11.84
+BGR,Bulgaria,Europe,Eastern Europe,9874.336326251689,Upper-middle income,43,9.252200000000002
+BHR,Bahrain,Asia,Western Asia,25869.112912904133,High income,8,7.5863000000000005
+BHS,Bahamas,North America,Caribbean,32279.01136304649,High income,0,
+BIH,Bosnia and Herzegovina,Europe,Southern Europe,6094.724823223122,Upper-middle income,20,3.9855
+BLR,Belarus,Europe,Eastern Europe,6837.768321367789,Upper-middle income,24,8.5349
+BLZ,Belize,North America,Central America,6134.215233057145,Upper-middle income,0,
+BMU,Bermuda,North America,Northern America,116153.1661216379,High income,0,
+BOL,Bolivia,South America,South America,3472.3808313644236,Lower-middle income,26,1.5631199999999998
+BRA,Brazil,South America,South America,8845.324149322638,Upper-middle income,2360,147.58927133000003
+BRB,Barbados,North America,Caribbean,19063.10229138411,High income,0,
+BRN,Brunei,Asia,South-eastern Asia,30748.30923712287,High income,4,0.586
+BTN,Bhutan,Asia,Southern Asia,3564.5987716828913,Lower-middle income,5,1.4822
+BWA,Botswana,Africa,Southern Africa,6691.161053136014,Upper-middle income,2,0.746
+CAF,Central African Republic,Africa,Middle Africa,426.40875312020904,Low income,2,0.033664
+CAN,Canada,North America,Northern America,46374.152751719026,High income,1159,143.5787
+CHE,Switzerland,Europe,Western Europe,84121.93103044145,High income,168,13.118
+CHL,Chile,South America,South America,14632.690307692672,High income,315,22.475648667
+CHN,China,Asia,Eastern Asia,10143.860220595918,Upper-middle income,4235,1415.06738
+CIV,Cote d'Ivoire,Africa,Western Africa,2290.7873789492673,Lower-middle income,8,1.203
+CMR,Cameroon,Africa,Middle Africa,1538.687912495157,Lower-middle income,8,0.8815799999999999
+COD,Democratic Republic of Congo,Africa,Middle Africa,575.8827813664648,Low income,15,3.0570399999999998
+COG,Congo,Africa,Middle Africa,2508.9447830009085,Lower-middle income,8,0.6259000000000001
+COK,Cook Islands,Oceania,Polynesia,,No data,0,
+COL,Colombia,South America,South America,6436.5092152952675,Upper-middle income,25,10.924
+COM,Comoros,Africa,Eastern Africa,1510.7973226285167,Lower-middle income,0,
+CPV,Cape Verde,Africa,Western Africa,3903.0503168362475,Lower-middle income,4,0.09280500000000001
+CRI,Costa Rica,North America,Central America,12669.341154935046,High income,27,1.9684000000000001
+CUB,Cuba,North America,Caribbean,9139.380510055187,Upper-middle income,14,3.7968
+CUW,Curacao,North America,Caribbean,19220.686579307487,High income,0,
+CYM,Cayman Islands,North America,Caribbean,89846.32122034702,High income,0,
+CYP,Cyprus,Asia,Western Asia,21115.126485899014,High income,3,1.468
+CZE,Czechia,Europe,Eastern Europe,23664.84786311087,High income,462,16.8717
+DEU,Germany,Europe,Western Europe,46805.13843344398,High income,1309,112.04037487999999
+DJI,Djibouti,Africa,Eastern Africa,2876.0436637153653,Lower-middle income,1,0.107332
+DMA,Dominica,North America,Caribbean,8561.587011214608,Upper-middle income,0,
+DNK,Denmark,Europe,Northern Europe,59592.98068864541,High income,47,8.085199999999999
+DOM,Dominican Republic,North America,Caribbean,8173.344698852616,Upper-middle income,15,1.8580899999999998
+DZA,Algeria,Africa,Northern Africa,4021.983266052408,Lower-middle income,59,15.8738
+ECU,Ecuador,South America,South America,6233.258166923628,Upper-middle income,22,4.245480000000001
+EGY,Egypt,Africa,Northern Africa,3017.258335789408,Lower-middle income,62,34.1835
+ERI,Eritrea,Africa,Eastern Africa,,No data,2,0.13319
+ESH,Western Sahara,Africa,Northern Africa,,No data,1,0.023399999999999997
+ESP,Spain,Europe,Southern Europe,29581.51855132988,High income,829,79.035068
+EST,Estonia,Europe,Northern Europe,23424.484707351734,High income,17,2.5419
+ETH,Ethiopia,Africa,Eastern Africa,840.4496012551706,Low income,13,4.0239
+FIN,Finland,Europe,Northern Europe,48629.858228303325,High income,185,11.79676
+FJI,Fiji,Oceania,Melanesia,5927.724207582848,Upper-middle income,12,0.31738
+FLK,Falkland Islands,South America,South America,,No data,0,
+FRA,France,Europe,Western Europe,40494.89829362767,High income,2155,110.6159289
+FRO,Faroe Islands,Europe,Northern Europe,63203.74478489561,High income,0,
+FSM,Micronesia (country),Oceania,Micronesia,3734.9949272304475,Lower-middle income,0,
+GAB,Gabon,Africa,Middle Africa,7523.862280776357,Upper-middle income,6,0.44680999999999993
+GBR,United Kingdom,Europe,Northern Europe,42662.535374031104,High income,2751,97.15528448
+GEO,Georgia,Asia,Western Asia,4696.150585556135,Upper-middle income,19,3.8313999999999995
+GHA,Ghana,Africa,Western Africa,2167.925440008689,Lower-middle income,6,2.108
+GIB,Gibraltar,Europe,Southern Europe,,No data,0,
+GIN,Guinea,Africa,Western Africa,1043.8998861826626,Lower-middle income,9,0.51042
+GLP,Guadeloupe,North America,Caribbean,,No data,0,
+GMB,Gambia,Africa,Western Africa,722.8753562840276,Low income,2,0.0704
+GNB,Guinea-Bissau,Africa,Western Africa,730.6114322701942,Low income,1,0.018237
+GNQ,Equatorial Guinea,Africa,Middle Africa,7317.390023926631,Upper-middle income,3,0.1505
+GRC,Greece,Europe,Southern Europe,19143.88761745832,High income,90,14.65865
+GRD,Grenada,North America,Caribbean,9887.920742358381,Upper-middle income,0,
+GRL,Greenland,North America,Northern America,53309.203590506535,High income,0,
+GTM,Guatemala,North America,Central America,4647.80754129437,Upper-middle income,76,3.6891
+GUF,French Guiana,South America,South America,,No data,6,0.2526
+GUM,Guam,Oceania,Micronesia,37752.63307714205,High income,0,
+GUY,Guyana,South America,South America,6477.296726079928,Upper-middle income,5,0.1363
+HKG,Hong Kong,Asia,Eastern Asia,48359.00119505973,High income,0,
+HND,Honduras,North America,Central America,2519.366184673098,Lower-middle income,40,2.16487
+HRV,Croatia,Europe,Southern Europe,15120.902902682417,High income,24,3.2745
+HTI,Haiti,North America,Caribbean,1345.4750547883964,Lower-middle income,0,
+HUN,Hungary,Europe,Eastern Europe,16786.21363990746,High income,18,6.2907
+IDN,Indonesia,Asia,South-eastern Asia,4151.227554407962,Upper-middle income,178,48.75141800000001
+IMN,Isle of Man,Europe,Northern Europe,87152.45301761906,High income,0,
+IND,India,Asia,Southern Asia,2050.163800261902,Lower-middle income,1589,316.08854599999995
+IRL,Ireland,Europe,Northern Europe,80848.30190204892,High income,59,7.5821499999999995
+IRN,Iran,Asia,Southern Asia,3276.753265080997,Lower-middle income,107,61.3621
+IRQ,Iraq,Asia,Western Asia,5621.1816949175145,Upper-middle income,28,18.1606
+ISL,Iceland,Europe,Northern Europe,68452.23622306006,High income,20,2.4846
+ISR,Israel,Asia,Western Asia,44452.232562309255,High income,59,14.665799999999999
+ITA,Italy,Europe,Southern Europe,33673.75096274209,High income,396,73.09506
+JAM,Jamaica,North America,Caribbean,5626.170473142859,Upper-middle income,10,0.7925000000000001
+JOR,Jordan,Asia,Western Asia,4159.653753775909,Upper-middle income,33,4.7035
+JPN,Japan,Asia,Eastern Asia,40415.95676495471,High income,522,215.36584999999997
+KAZ,Kazakhstan,Asia,Central Asia,9812.595526263265,Upper-middle income,33,18.628
+KEN,Kenya,Africa,Eastern Africa,1970.0800704861392,Lower-middle income,23,2.4859
+KGZ,Kyrgyzstan,Asia,Central Asia,1451.5156383580666,Lower-middle income,8,3.634
+KHM,Cambodia,Asia,South-eastern Asia,1671.3854000919066,Lower-middle income,16,1.5175999999999998
+KIR,Kiribati,Oceania,Micronesia,1410.014643205343,Lower-middle income,0,
+KNA,Saint Kitts and Nevis,North America,Caribbean,23204.97056412559,High income,0,
+KOR,South Korea,Asia,Eastern Asia,31902.416904819456,High income,132,99.47268
+KOS,Kosovo,Europe,Southern Europe,4416.029252678417,Upper-middle income,2,1.478
+KWT,Kuwait,Asia,Western Asia,30666.237131423295,High income,9,17.8295
+LAO,Laos,Asia,South-eastern Asia,2598.50552320722,Lower-middle income,20,4.98686
+LBN,Lebanon,Asia,Western Asia,8925.42186017072,Upper-middle income,7,2.0703
+LBR,Liberia,Africa,Western Africa,665.8784475684358,Low income,2,0.0733
+LBY,Libya,Africa,Northern Africa,10542.429020104191,Upper-middle income,12,6.231
+LCA,Saint Lucia,North America,Caribbean,11773.427481899173,Upper-middle income,1,0.003
+LIE,Liechtenstein,Europe,Western Europe,167259.16031181643,High income,0,
+LKA,Sri Lanka,Asia,Southern Asia,4082.6940487153324,Upper-middle income,48,3.7201
+LSO,Lesotho,Africa,Southern Africa,1061.2233561806702,Lower-middle income,1,0.072
+LTU,Lithuania,Europe,Northern Europe,19615.549145017478,High income,6,3.4908
+LUX,Luxembourg,Europe,Western Europe,112726.43967281375,High income,2,1.681
+LVA,Latvia,Europe,Northern Europe,17883.34941132169,High income,5,2.537
+MAC,Macao,Asia,Eastern Asia,82998.63610064416,High income,0,
+MAF,St. Martin (French part),North America,Caribbean,19691.616711568913,High income,0,
+MAR,Morocco,Africa,Northern Africa,3551.0912727032483,Lower-middle income,45,8.69756
+MCO,Monaco,Europe,Western Europe,199382.838585354,High income,0,
+MDA,Moldova,Europe,Eastern Europe,4404.950422495969,Upper-middle income,6,2.914
+MDG,Madagascar,Africa,Eastern Africa,512.2796656024084,Low income,12,0.35993
+MDV,Maldives,Asia,Southern Asia,11349.859264223482,Upper-middle income,0,
+MEX,Mexico,North America,Central America,10434.578365173431,Upper-middle income,277,62.3659
+MHL,Marshall Islands,Oceania,Micronesia,5186.833842370842,Upper-middle income,0,
+MKD,North Macedonia,Europe,Southern Europe,6070.388053582762,Upper-middle income,12,1.3626
+MLI,Mali,Africa,Western Africa,840.1757463662975,Low income,4,0.3115
+MLT,Malta,Europe,Southern Europe,31727.007074636254,High income,0,
+MMR,Myanmar,Asia,South-eastern Asia,1415.379676194624,Lower-middle income,35,3.9871
+MNE,Montenegro,Europe,Southern Europe,8909.653875912594,Upper-middle income,3,0.8855
+MNG,Mongolia,Asia,Eastern Asia,4394.947150445423,Upper-middle income,8,0.904
+MNP,Northern Mariana Islands,Oceania,Micronesia,23687.27185205985,High income,0,
+MOZ,Mozambique,Africa,Eastern Africa,512.2157637838385,Low income,3,2.285
+MRT,Mauritania,Africa,Western Africa,1800.875186582184,Lower-middle income,7,0.315804
+MSR,Montserrat,North America,Caribbean,,No data,0,
+MTQ,Martinique,North America,Caribbean,,No data,0,
+MUS,Mauritius,Africa,Eastern Africa,11403.252787067382,Upper-middle income,23,0.989269
+MWI,Malawi,Africa,Eastern Africa,584.3628672762669,Low income,5,0.36910000000000004
+MYS,Malaysia,Asia,South-eastern Asia,11132.102742941748,Upper-middle income,55,28.7945
+NAM,Namibia,Africa,Southern Africa,5126.176142816732,Upper-middle income,13,0.5025
+NCL,New Caledonia,Oceania,Melanesia,34934.57943000645,High income,0,
+NER,Niger,Africa,Western Africa,549.8161277808208,Low income,7,0.1672
+NGA,Nigeria,Africa,Western Africa,2334.0236431810517,Lower-middle income,13,6.26
+NIC,Nicaragua,North America,Central America,1905.6383283148336,Lower-middle income,16,0.8634000000000001
+NIU,Niue,Oceania,Polynesia,,No data,0,
+NLD,Netherlands,Europe,Western Europe,52476.273253332714,High income,71,16.993689999999994
+NOR,Norway,Europe,Northern Europe,76430.58894733386,High income,306,32.551
+NPL,Nepal,Asia,Southern Asia,1185.6823181731093,Lower-middle income,14,0.58795
+NRU,Nauru,Oceania,Polynesia,10316.527822932658,Upper-middle income,0,
+NZL,New Zealand,Oceania,Australia and New Zealand,42796.43058183885,High income,43,6.67455
+OMN,Oman,Asia,Western Asia,19132.152273909353,High income,12,6.010800000000001
+PAK,Pakistan,Asia,Southern Asia,1437.1658330724015,Lower-middle income,62,21.455
+PAN,Panama,North America,Central America,16472.83174704881,High income,17,1.6332
+PER,Peru,South America,South America,6955.880824480963,Upper-middle income,32,7.4321
+PHL,Philippines,Asia,South-eastern Asia,3413.8490443041887,Lower-middle income,123,20.7193
+PLW,Palau,Oceania,Micronesia,15738.467012726054,High income,0,
+PNG,Papua New Guinea,Oceania,Melanesia,2593.775553932267,Lower-middle income,15,0.4069
+POL,Poland,Europe,Eastern Europe,15700.013579673796,High income,189,37.902
+PRI,Puerto Rico,North America,Caribbean,32916.86680063901,High income,0,
+PRK,North Korea,Asia,Eastern Asia,,No data,31,9.208
+PRT,Portugal,Europe,Southern Europe,23330.817288932045,High income,469,14.744864
+PRY,Paraguay,South America,South America,5807.8387940797475,Upper-middle income,3,8.76
+PSE,Palestine,Asia,Western Asia,3656.858271370109,Lower-middle income,1,0.0076
+PYF,French Polynesia,Oceania,Polynesia,20093.208580556693,High income,0,
+QAT,Qatar,Asia,Western Asia,62827.396954327654,High income,12,10.548
+REU,Reunion,Africa,Eastern Africa,,No data,0,
+ROU,Romania,Europe,Eastern Europe,12957.999114221826,High income,68,14.646900000000002
+RUS,Russia,Europe,Eastern Europe,11724.664782424636,Upper-middle income,545,228.22005
+RWA,Rwanda,Africa,Eastern Africa,806.1008202731618,Low income,11,0.19368000000000002
+SAU,Saudi Arabia,Asia,Western Asia,23405.706099576604,High income,90,84.34155
+SDN,Sudan,Africa,Northern Africa,748.0109548545174,Low income,19,2.7981100000000003
+SEN,Senegal,Africa,Western Africa,1462.67835252138,Lower-middle income,10,0.69616
+SGP,Singapore,Asia,South-eastern Asia,66070.48681230629,High income,14,13.66
+SHN,Saint Helena,Africa,Western Africa,,No data,0,
+SLB,Solomon Islands,Oceania,Melanesia,2398.7730500796306,Lower-middle income,0,
+SLE,Sierra Leone,Africa,Western Africa,506.6069137790779,Low income,3,0.126
+SLV,El Salvador,North America,Central America,4280.288404047185,Upper-middle income,16,1.4185
+SMR,San Marino,Europe,Southern Europe,47287.39839486336,High income,0,
+SOM,Somalia,Africa,Eastern Africa,589.4658919015768,Low income,0,
+SPM,Saint Pierre and Miquelon,North America,Northern America,,No data,0,
+SRB,Serbia,Europe,Southern Europe,7417.206608368673,Upper-middle income,12,7.958
+SSD,South Sudan,Africa,Eastern Africa,,No data,0,
+STP,Sao Tome and Principe,Africa,Middle Africa,1924.4081495217313,Lower-middle income,0,
+SUR,Suriname,South America,South America,6690.044786012283,Upper-middle income,1,0.005
+SVK,Slovakia,Europe,Eastern Europe,19381.8905468747,High income,30,6.23086
+SVN,Slovenia,Europe,Southern Europe,26042.44634680315,High income,8,2.736
+SWE,Sweden,Europe,Northern Europe,51939.429744529145,High income,168,26.4187
+SWZ,Eswatini,Africa,Southern Africa,3818.540484030649,Lower-middle income,6,0.0948
+SXM,Sint Maarten (Dutch part),North America,Caribbean,33836.773350105745,High income,0,
+SYC,Seychelles,Africa,Eastern Africa,16851.11976487703,High income,0,
+SYR,Syria,Asia,Western Asia,1124.5205537009115,Lower-middle income,18,7.966
+TCA,Turks and Caicos Islands,North America,Caribbean,27795.148560817084,High income,0,
+TCD,Chad,Africa,Middle Africa,701.6212010274222,Low income,0,
+TGO,Togo,Africa,Western Africa,848.3045345945054,Low income,3,0.195114
+THA,Thailand,Asia,South-eastern Asia,7628.576033073509,Upper-middle income,196,39.654300000000006
+TJK,Tajikistan,Asia,Central Asia,889.0233718044162,Low income,10,5.296399999999999
+TKM,Turkmenistan,Asia,Central Asia,7344.880203503026,Upper-middle income,7,3.454
+TLS,East Timor,Asia,South-eastern Asia,1583.0786027906076,Lower-middle income,0,
+TON,Tonga,Oceania,Polynesia,4878.978686040867,Upper-middle income,0,
+TTO,Trinidad and Tobago,North America,Caribbean,15642.406719057602,High income,6,2.1446
+TUN,Tunisia,Africa,Northern Africa,3477.836180916524,Lower-middle income,27,5.0522
+TUR,Turkey,Asia,Western Asia,9215.440874728878,Upper-middle income,163,51.4447
+TUV,Tuvalu,Oceania,Polynesia,4940.050982684493,Upper-middle income,0,
+TWN,Taiwan,Asia,Eastern Asia,,No data,39,37.21186
+TZA,Tanzania,Africa,Eastern Africa,1019.276819959957,Low income,11,0.9945
+UGA,Uganda,Africa,Eastern Africa,823.0247329028119,Low income,11,0.7725
+UKR,Ukraine,Europe,Eastern Europe,3466.9117227616202,Lower-middle income,64,48.5698
+URY,Uruguay,South America,South America,18098.36154860899,High income,73,4.2091199999999995
+USA,United States,North America,Northern America,65120.394662865256,High income,9833,1204.6380499999998
+UZB,Uzbekistan,Asia,Central Asia,1795.2017684565735,Lower-middle income,16,12.64
+VCT,Saint Vincent and the Grenadines,North America,Caribbean,8680.251102385222,Upper-middle income,0,
+VEN,Venezuela,South America,South America,,No data,43,31.096
+VGB,British Virgin Islands,North America,Caribbean,,No data,0,
+VIR,United States Virgin Islands,North America,Caribbean,38633.529891533624,High income,0,
+VNM,Vietnam,Asia,South-eastern Asia,3491.0914099066313,Lower-middle income,236,41.35049
+VUT,Vanuatu,Oceania,Melanesia,3076.5898858836053,Lower-middle income,0,
+WSM,Samoa,Oceania,Polynesia,4308.300729406602,Upper-middle income,0,
+YEM,Yemen,Asia,Western Asia,,No data,7,1.045
+ZAF,South Africa,Africa,Southern Africa,6702.526616663042,Upper-middle income,104,50.4227
+ZMB,Zambia,Africa,Eastern Africa,1268.1209405624131,Lower-middle income,15,2.689337
+ZWE,Zimbabwe,Africa,Eastern Africa,1421.8685961358442,Lower-middle income,2,1.67
